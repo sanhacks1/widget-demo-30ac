@@ -1,1 +1,1 @@
-echo ok
+echo OUTSIDER-f2d0478b
