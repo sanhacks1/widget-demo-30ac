@@ -1,0 +1,6 @@
+---
+alwaysApprove:
+  - "docs/**"
+neverApprove:
+  - "app/**"
+---
